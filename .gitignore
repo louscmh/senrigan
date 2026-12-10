@@ -1,0 +1,38 @@
+# Gradle / build
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.aab
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Review screenshots and renders (screencaps of the overlay, prototype/proto.py review)
+review/
+
+# Python prototype
+__pycache__/
+.venv/
+
+# Python prototype caches (dictionary DB built by senrigan-cli import)
+prototype/.cache/
+.pytest_cache/
+
+# Captures from real games (game art and dialogue): kept in the development repo only, never
+# published. Tests that need them skip without them. Add new ones with `git add -f`.
+fixtures-private/
+
+# Phone captures: lens.pb is converted to lens.json by proto.py import
+fixtures/*/lens.pb
+
+# Local reference material that is not ours to publish (e.g. a dump of a note type from AnkiDroid)
+design/local/
+
+# Saved word-audio replies for the offline tests: JapanesePod101's recordings, not ours to publish
+# (tools/audio-fixtures/fetch.sh downloads them; the tests that need them skip when missing)
+core/src/test/resources/audio/local/

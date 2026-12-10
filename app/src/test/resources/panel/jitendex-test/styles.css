@@ -1,0 +1,4 @@
+span[data-sc-content="part-of-speech-info"] { background-color: #565656; color: white; }
+span[data-sc-content="misc-info"] { background-color: brown; color: white; }
+span[data-sc-content="field-info"] { background-color: purple; color: white; }
+span[data-sc-content="dialect-info"] { background-color: green; color: white; }

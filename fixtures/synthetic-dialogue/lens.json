@@ -1,0 +1,747 @@
+{
+ "capture": {
+  "client": "chrome-lens-py 4.0.0",
+  "captured_at": "2026-12-10T08:03:37+00:00",
+  "image_size": [
+   1280,
+   720
+  ]
+ },
+ "objects_response": {
+  "overlay_objects": [
+   {
+    "id": "SalientRegion-Top",
+    "geometry": {
+     "bounding_box": {
+      "center_x": 0.50097656,
+      "center_y": 0.7847222,
+      "width": 0.9355469,
+      "height": 0.3888889,
+      "rotation_z": 0.0,
+      "coordinate_type": "NORMALIZED"
+     }
+    },
+    "interaction_properties": {
+     "select_on_tap": true
+    },
+    "rendering_metadata": {
+     "render_type": "GLEAM"
+    },
+    "is_fulfilled": true
+   },
+   {
+    "id": "DetectedObject-WholeImage",
+    "geometry": {
+     "bounding_box": {
+      "center_x": 0.5,
+      "center_y": 0.5,
+      "width": 1.0,
+      "height": 1.0,
+      "rotation_z": 0.0,
+      "coordinate_type": "NORMALIZED"
+     }
+    },
+    "interaction_properties": {},
+    "rendering_metadata": {
+     "render_type": "GLEAM"
+    },
+    "is_fulfilled": true
+   }
+  ],
+  "text": {
+   "text_layout": {
+    "paragraphs": [
+     {
+      "id": {},
+      "lines": [
+       {
+        "words": [
+         {
+          "id": {
+           "id": "2"
+          },
+          "plain_text": "SKIP",
+          "text_separator": " ",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.052343555,
+            "center_y": 0.062501155,
+            "width": 0.046875,
+            "height": 0.025,
+            "rotation_z": 2.7731161e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         }
+        ],
+        "geometry": {
+         "bounding_box": {
+          "center_x": 0.052343555,
+          "center_y": 0.062501155,
+          "width": 0.046875,
+          "height": 0.025,
+          "rotation_z": 2.7731161e-05,
+          "coordinate_type": "NORMALIZED"
+         }
+        }
+       }
+      ],
+      "geometry": {
+       "bounding_box": {
+        "center_x": 0.052343555,
+        "center_y": 0.062501155,
+        "width": 0.046875,
+        "height": 0.025,
+        "rotation_z": 2.7731161e-05,
+        "coordinate_type": "NORMALIZED"
+       }
+      }
+     },
+     {
+      "id": {
+       "id": "3"
+      },
+      "lines": [
+       {
+        "words": [
+         {
+          "id": {
+           "id": "5"
+          },
+          "plain_text": "ミナト",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.09607377,
+            "center_y": 0.6515127,
+            "width": 0.065625,
+            "height": 0.033333335,
+            "rotation_z": 0.002123364,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         }
+        ],
+        "geometry": {
+         "bounding_box": {
+          "center_x": 0.09607377,
+          "center_y": 0.6515127,
+          "width": 0.065625,
+          "height": 0.033333335,
+          "rotation_z": 0.002123364,
+          "coordinate_type": "NORMALIZED"
+         }
+        }
+       }
+      ],
+      "geometry": {
+       "bounding_box": {
+        "center_x": 0.09607377,
+        "center_y": 0.6515127,
+        "width": 0.065625,
+        "height": 0.033333335,
+        "rotation_z": 0.002123364,
+        "coordinate_type": "NORMALIZED"
+       }
+      }
+     },
+     {
+      "id": {
+       "id": "6"
+      },
+      "lines": [
+       {
+        "words": [
+         {
+          "id": {
+           "id": "8"
+          },
+          "plain_text": "細かい",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.114063755,
+            "center_y": 0.7437437,
+            "width": 0.0859375,
+            "height": 0.054166667,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "9"
+          },
+          "plain_text": "話",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.17343871,
+            "center_y": 0.7430535,
+            "width": 0.028125,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "10"
+          },
+          "plain_text": "は",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.20468871,
+            "center_y": 0.74305385,
+            "width": 0.0234375,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "11"
+          },
+          "plain_text": "後回し",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.2609387,
+            "center_y": 0.74304926,
+            "width": 0.0859375,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "12"
+          },
+          "plain_text": "だ",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.32265747,
+            "center_y": 0.7430538,
+            "width": 0.025,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "13"
+          },
+          "plain_text": "･･････",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.3667981,
+            "center_y": 0.74305165,
+            "width": 0.05390625,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "14"
+          },
+          "plain_text": "とにかく",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.45429808,
+            "center_y": 0.743048,
+            "width": 0.10390625,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "15"
+          },
+          "plain_text": "港",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.5296887,
+            "center_y": 0.7430535,
+            "width": 0.028125,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "16"
+          },
+          "plain_text": "の",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.5589856,
+            "center_y": 0.7430538,
+            "width": 0.02421875,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "17"
+          },
+          "plain_text": "倉庫",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.6035168,
+            "center_y": 0.7430514,
+            "width": 0.05703125,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "18"
+          },
+          "plain_text": "へ",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.6484387,
+            "center_y": 0.7430536,
+            "width": 0.0265625,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "19"
+          },
+          "plain_text": "行こ",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.69140744,
+            "center_y": 0.7430519,
+            "width": 0.05,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "20"
+          },
+          "plain_text": "う",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.73593867,
+            "center_y": 0.7430543,
+            "width": 0.0171875,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "21"
+          },
+          "plain_text": "じゃ",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.78281367,
+            "center_y": 0.7430522,
+            "width": 0.046875,
+            "height": 0.05277778,
+            "rotation_z": -8.187815e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "22"
+          },
+          "plain_text": "な",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.8261731,
+            "center_y": 0.7430538,
+            "width": 0.02421875,
+            "height": 0.05277778,
+            "rotation_z": -8.187816e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         }
+        ],
+        "geometry": {
+         "bounding_box": {
+          "center_x": 0.45468873,
+          "center_y": 0.7436941,
+          "width": 0.7671875,
+          "height": 0.054166667,
+          "rotation_z": -8.187815e-05,
+          "coordinate_type": "NORMALIZED"
+         }
+        }
+       },
+       {
+        "words": [
+         {
+          "id": {
+           "id": "24"
+          },
+          "plain_text": "いか",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.10000068,
+            "center_y": 0.8326368,
+            "width": 0.05625,
+            "height": 0.056944445,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "25"
+          },
+          "plain_text": "。",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.13359442,
+            "center_y": 0.8319441,
+            "width": 0.009375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "26"
+          },
+          "plain_text": "「",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.1816413,
+            "center_y": 0.8319441,
+            "width": 0.00859375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "27"
+          },
+          "plain_text": "霜鍔卿",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.23046942,
+            "center_y": 0.8319411,
+            "width": 0.0875,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "28"
+          },
+          "plain_text": "」",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.28203192,
+            "center_y": 0.8319441,
+            "width": 0.009375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "29"
+          },
+          "plain_text": "の",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.32031316,
+            "center_y": 0.8319435,
+            "width": 0.025,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "30"
+          },
+          "plain_text": "噂",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.3519538,
+            "center_y": 0.83194345,
+            "width": 0.02578125,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "31"
+          },
+          "plain_text": "が",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.3804694,
+            "center_y": 0.83194333,
+            "width": 0.028125,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "32"
+          },
+          "plain_text": "本当",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.42343816,
+            "center_y": 0.83194244,
+            "width": 0.0546875,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "33"
+          },
+          "plain_text": "か",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.47109443,
+            "center_y": 0.8319435,
+            "width": 0.025,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "34"
+          },
+          "plain_text": "どう",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.5140632,
+            "center_y": 0.8319427,
+            "width": 0.046875,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "35"
+          },
+          "plain_text": "か",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.56054753,
+            "center_y": 0.83194345,
+            "width": 0.02578125,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "36"
+          },
+          "plain_text": "、",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.57812566,
+            "center_y": 0.8319441,
+            "width": 0.009375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "37"
+          },
+          "plain_text": "確かめ",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.64531314,
+            "center_y": 0.83194125,
+            "width": 0.0859375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "38"
+          },
+          "plain_text": "て",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.70586,
+            "center_y": 0.8319435,
+            "width": 0.02421875,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "39"
+          },
+          "plain_text": "やる",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.74961007,
+            "center_y": 0.83194244,
+            "width": 0.05390625,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         },
+         {
+          "id": {
+           "id": "40"
+          },
+          "plain_text": "。",
+          "text_separator": "",
+          "geometry": {
+           "bounding_box": {
+            "center_x": 0.78593814,
+            "center_y": 0.8319441,
+            "width": 0.009375,
+            "height": 0.055555556,
+            "rotation_z": -4.257781e-05,
+            "coordinate_type": "NORMALIZED"
+           }
+          }
+         }
+        ],
+        "geometry": {
+         "bounding_box": {
+          "center_x": 0.43125066,
+          "center_y": 0.8326117,
+          "width": 0.71875,
+          "height": 0.056944445,
+          "rotation_z": -4.257781e-05,
+          "coordinate_type": "NORMALIZED"
+         }
+        }
+       }
+      ],
+      "geometry": {
+       "bounding_box": {
+        "center_x": 0.45469004,
+        "center_y": 0.7888463,
+        "width": 0.7671875,
+        "height": 0.14444445,
+        "rotation_z": -6.237739e-05,
+        "coordinate_type": "NORMALIZED"
+       }
+      }
+     }
+    ]
+   },
+   "content_language": "ja"
+  },
+  "cluster_info": {
+   "server_session_id": "Y08_16Wz5-qvSeo0ubQier_wXNV7Us6eVOJabLm8_JC-csXJl0Hk1w",
+   "search_session_id": "jmZIWCjekRWoI5WcywBxqDaWxLjREARCgm4ZJMmYxyZbMxixM5uS-g",
+   "routing_info": {}
+  }
+ }
+}

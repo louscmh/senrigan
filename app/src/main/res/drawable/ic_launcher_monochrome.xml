@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Themed icon (Android 13+): one colour, tinted by the launcher. Eye outline, iris ring and the
+     mountain silhouette (design/icon.md). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group android:name="iris">
+        <clip-path android:pathData="M41,56a13,13 0,1 0,26 0a13,13 0,1 0,-26 0Z" />
+        <path android:fillColor="#FFFFFFFF" android:pathData="M40,61L51,49L54.5,52L57,49.5L68,61Z" />
+    </group>
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="2" android:pathData="M41,56a13,13 0,1 0,26 0a13,13 0,1 0,-26 0Z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:strokeLineJoin="round" android:pathData="M24,56Q54,22 84,56Q54,90 24,56Z" />
+</vector>

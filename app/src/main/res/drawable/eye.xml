@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The launcher icon's eye on its own (no badge), cropped to the eye: the same paths as
+     ic_launcher_foreground.xml, moved by (-22, -36). The eye itself is 60 of the 64 units wide.
+     Used by the home screen's title row and the welcome illustration; keep in step with the icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="40dp"
+    android:viewportWidth="64"
+    android:viewportHeight="40">
+    <group android:translateX="-22" android:translateY="-36">
+        <path android:fillColor="#F6F0E2" android:pathData="M24,56Q54,22 84,56Q54,90 24,56Z" />
+        <group android:name="iris">
+            <clip-path android:pathData="M41,56a13,13 0,1 0,26 0a13,13 0,1 0,-26 0Z" />
+            <path android:fillColor="#5D86C6" android:pathData="M40,42h28v28h-28Z" />
+            <path android:fillColor="#EC5A3E" android:pathData="M59.4,49.5a2.6,2.6 0,1 0,5.2 0a2.6,2.6 0,1 0,-5.2 0Z" />
+            <path android:fillColor="#1A2D63" android:pathData="M40,61L51,49L54.5,52L57,49.5L68,61Z" />
+            <path android:fillColor="#EEF3FB" android:pathData="M48.5,51.9L51,49L54.5,52L57,49.5L59.4,52.3L56.8,51.8L54.6,53.8L51.3,51.9Z" />
+            <path android:fillColor="#2D4E91" android:pathData="M40,61h28v9h-28Z" />
+            <path android:strokeColor="#F2C14E" android:strokeWidth="0.8" android:strokeLineCap="round"
+                android:pathData="M45,63.2H53M56,65.4H64M47,67.6H58" />
+        </group>
+        <path android:strokeColor="#0D1530" android:strokeWidth="2" android:pathData="M41,56a13,13 0,1 0,26 0a13,13 0,1 0,-26 0Z" />
+        <path android:strokeColor="#0D1530" android:strokeWidth="3" android:strokeLineJoin="round" android:pathData="M24,56Q54,22 84,56Q54,90 24,56Z" />
+    </group>
+</vector>

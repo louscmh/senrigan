@@ -1,0 +1,8 @@
+{
+  "title": "Mini JMdict",
+  "revision": "jmdict-test-1",
+  "format": 3,
+  "sequenced": true,
+  "author": "senrigan tests",
+  "description": "Hand-made JMdict-style fixture (plain-string definitions)"
+}

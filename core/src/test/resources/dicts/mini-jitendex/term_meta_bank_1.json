@@ -1,0 +1,7 @@
+[
+["食べる", "freq", {"reading": "たべる", "frequency": {"value": 500, "displayValue": "500"}}],
+["生", "freq", {"reading": "なま", "frequency": 1200}],
+["生", "freq", {"reading": "せい", "frequency": 300}],
+["本", "freq", 250],
+["日本語", "pitch", {"reading": "にほんご", "pitches": [{"position": 0}]}]
+]

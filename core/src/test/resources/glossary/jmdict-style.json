@@ -1,0 +1,20 @@
+[{"type": "structured-content", "content": [
+  {"data": {"content": "glossary"}, "lang": "en", "style": {"listStyleType": "circle"}, "tag": "ul", "content": [
+    {"tag": "li", "content": "long (distance)"},
+    {"tag": "li", "content": "lengthy"}
+  ]},
+  {"data": {"content": "notes"}, "lang": "ja", "tag": "ul", "content": [{"tag": "li", "content": "oft. as 長く"}]},
+  {"data": {"content": "infoGlossary"}, "lang": "en", "tag": "ul", "content": [{"tag": "li", "content": "of time as well"}]},
+  {"data": {"content": "antonyms"}, "lang": "en", "tag": "ul", "content": [{"tag": "li", "content": [
+    "antonym: ",
+    {"href": "?query=短い&wildcards=off", "lang": "ja", "tag": "a", "content": "短い"},
+    {"data": {"content": "refGlosses"}, "style": {"fontSize": "65%"}, "tag": "span", "content": " 1. short"}
+  ]}]},
+  {"data": {"content": "examples"}, "lang": "ja", "tag": "ul", "content": [
+    {"tag": "li", "content": "長い手紙を書いた。"},
+    {"lang": "en", "tag": "li", "content": "I wrote a long letter."},
+    {"tag": "li", "content": "長い川だ。"},
+    {"lang": "en", "tag": "li", "content": "It's a long river."}
+  ]},
+  {"data": {"content": "formsTable"}, "tag": "table", "content": [{"tag": "tr", "content": [{"tag": "th", "content": "長い"}]}]}
+]}]

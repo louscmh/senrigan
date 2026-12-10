@@ -1,0 +1,87 @@
+[
+ {
+  "x": 386,
+  "y": 564,
+  "note": "行 of 行っちゃった",
+  "expect": {
+   "char": "行",
+   "sentence": "昨日、学校に行っちゃったんだけど、誰もいなかった。",
+   "term": "行く",
+   "matched": "行っちゃった"
+  }
+ },
+ {
+  "x": 254,
+  "y": 564,
+  "note": "学 of 学校",
+  "expect": {
+   "char": "学",
+   "sentence": "昨日、学校に行っちゃったんだけど、誰もいなかった。",
+   "term": "学校",
+   "matched": "学校"
+  }
+ },
+ {
+  "x": 273,
+  "y": 521,
+  "note": "on the furigana がっこう: maps to the kanji below",
+  "expect": {
+   "char": "学",
+   "term": "学校"
+  }
+ },
+ {
+  "x": 120,
+  "y": 645,
+  "note": "誰 at the start of the wrapped second line (誰も is its own JMdict entry)",
+  "expect": {
+   "char": "誰",
+   "sentence": "昨日、学校に行っちゃったんだけど、誰もいなかった。",
+   "term": "誰も"
+  }
+ },
+ {
+  "x": 604,
+  "y": 645,
+  "note": "残 of 残念 (has furigana)",
+  "expect": {
+   "char": "残",
+   "sentence": "本当に残念だ！",
+   "term": "残念",
+   "matched": "残念"
+  }
+ },
+ {
+  "x": 134,
+  "y": 478,
+  "note": "speaker name is its own run",
+  "expect": {
+   "char": "ウ",
+   "sentence": "ユウキ"
+  }
+ },
+ {
+  "x": 840,
+  "y": 564,
+  "note": "right of line 1, within one line-height",
+  "expect": {
+   "char": "、"
+  }
+ },
+ {
+  "x": 900,
+  "y": 564,
+  "note": "right of line 1, beyond one line-height",
+  "expect": {
+   "hit": false
+  }
+ },
+ {
+  "x": 600,
+  "y": 200,
+  "note": "sky",
+  "expect": {
+   "hit": false
+  }
+ }
+]

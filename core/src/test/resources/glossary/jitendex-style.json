@@ -1,0 +1,50 @@
+[{"type": "structured-content", "content": [
+  {"tag": "ul", "lang": "ja", "data": {"content": "sense-groups"}, "content": [
+    {"tag": "li", "data": {"content": "sense-group"}, "content": [
+      {"tag": "span", "title": "Godan verb with 'ku' ending", "data": {"class": "tag", "code": "v5k", "content": "part-of-speech-info"}, "content": "5-dan"},
+      {"tag": "span", "title": "intransitive verb", "data": {"class": "tag", "code": "vi", "content": "part-of-speech-info"}, "content": "intransitive"},
+      {"tag": "ol", "content": [
+        {"tag": "li", "style": {"listStyleType": "\"①\""}, "data": {"content": "sense"}, "content": [
+          {"tag": "ul", "data": {"content": "glossary"}, "content": [
+            {"tag": "li", "content": "to walk somewhere"},
+            {"tag": "li", "content": "to head off"}
+          ]},
+          {"tag": "div", "data": {"content": "extra-info"}, "content": [
+            {"tag": "div", "content": {"tag": "div", "data": {"class": "extra-box", "content": "example-sentence"}, "content": [
+              {"tag": "div", "data": {"content": "example-sentence-a"}, "content": {"tag": "span", "lang": "ja", "content": [
+                "朝", {"tag": "ruby", "content": ["駅", {"tag": "rt", "content": "えき"}]}, "へ",
+                {"tag": "span", "data": {"content": "example-keyword"}, "content": [{"tag": "ruby", "content": ["歩", {"tag": "rt", "content": "ある"}]}, "いた"]},
+                "。"
+              ]}},
+              {"tag": "div", "data": {"content": "example-sentence-b"}, "content": [
+                {"tag": "span", "lang": "en", "content": "I walked to the station in the morning."},
+                {"tag": "span", "data": {"content": "attribution-footnote"}, "content": "[1]"}
+              ]}
+            ]}},
+            {"tag": "div", "content": {"tag": "div", "data": {"class": "extra-box", "content": "xref"}, "content": [
+              {"tag": "div", "data": {"content": "xref-content"}, "content": [
+                {"tag": "span", "lang": "en", "data": {"content": "reference-label"}, "content": "See also"},
+                {"tag": "a", "lang": "ja", "href": "?query=%E8%B5%B0%E3%82%8B&wildcards=off", "content": [{"tag": "ruby", "content": ["走", {"tag": "rt", "content": "はし"}]}, "る"]}
+              ]},
+              {"tag": "div", "data": {"content": "xref-glossary"}, "content": "① to move fast on foot"}
+            ]}}
+          ]}
+        ]},
+        {"tag": "li", "style": {"listStyleType": "\"②\""}, "data": {"content": "sense"}, "content": [
+          {"tag": "span", "title": "colloquial", "data": {"class": "tag", "code": "col", "content": "misc-info"}, "content": "colloquial"},
+          {"tag": "ul", "data": {"content": "glossary"}, "content": {"tag": "li", "content": "to go well"}},
+          {"tag": "div", "data": {"content": "extra-info"}, "content": {"tag": "div", "content": {"tag": "div", "data": {"class": "extra-box", "content": "sense-note"}, "content": [
+            {"tag": "div", "data": {"class": "extra-label", "content": "sense-note-label"}, "content": "Note"},
+            {"tag": "div", "data": {"class": "extra-content", "content": "sense-note-content"}, "content": "usu. as うまく〜"}
+          ]}}}
+        ]}
+      ]}
+    ]},
+    {"tag": "li", "data": {"content": "sense-group"}, "content": [
+      {"tag": "span", "title": "noun (common) (futsuumeishi)", "data": {"class": "tag", "code": "n", "content": "part-of-speech-info"}, "content": "noun"},
+      {"tag": "div", "data": {"content": "sense"}, "content": {"tag": "ul", "data": {"content": "glossary"}, "content": [{"tag": "li", "content": "a walk"}, {"tag": "li", "content": "<stroll>"}]}}
+    ]}
+  ]},
+  {"tag": "div", "data": {"content": "forms"}, "content": [{"tag": "span", "content": "forms"}, {"tag": "ul", "content": [{"tag": "li", "content": "歩く"}]}]},
+  {"tag": "div", "data": {"content": "attribution"}, "content": {"tag": "a", "href": "https://example.org", "content": "Jitendex"}}
+]}]

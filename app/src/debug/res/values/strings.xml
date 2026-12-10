@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Debug builds sit next to the release app on the phone: a different name in the launcher
+         and in Accessibility settings, so the two can be told apart. -->
+    <string name="app_name" translatable="false">Senrigan (debug)</string>
+</resources>

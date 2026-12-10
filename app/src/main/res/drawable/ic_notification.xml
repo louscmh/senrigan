@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon: an eye (千理眼). Notification icons must be single-colour on transparent. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,5C6.5,5 2.4,9.3 1,12c1.4,2.7 5.5,7 11,7s9.6,-4.3 11,-7c-1.4,-2.7 -5.5,-7 -11,-7zM12,16.5c-2.5,0 -4.5,-2 -4.5,-4.5s2,-4.5 4.5,-4.5 4.5,2 4.5,4.5 -2,4.5 -4.5,4.5zM12,9.5c-1.4,0 -2.5,1.1 -2.5,2.5s1.1,2.5 2.5,2.5 2.5,-1.1 2.5,-2.5 -1.1,-2.5 -2.5,-2.5z" />
+</vector>

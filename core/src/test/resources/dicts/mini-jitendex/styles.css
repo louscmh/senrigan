@@ -1,0 +1,12 @@
+/* Test styles in the Jitendex manner: attribute selectors, a list, nesting. */
+span[data-sc-class="tag"] {
+    border-radius: 0.3em;
+    font-size: 0.8em;
+}
+
+li[data-sc-content="sense"] {
+    padding-left: 0.25em;
+    & ul[data-sc-content="glossary"] {
+        list-style-type: none;
+    }
+}

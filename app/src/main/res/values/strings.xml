@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Senrigan</string>
+    <string name="service_description">Shows a floating button. Tap it to look up words on screen. The screenshot is sent to Google Lens (read on the phone when offline). Nothing runs until you tap the button.</string>
+    <string name="bubble_description">Look up text on screen</string>
+</resources>

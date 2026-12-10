@@ -1,0 +1,584 @@
+{
+ "version": 2,
+ "source": "lens",
+ "image": {
+  "width": 1280,
+  "height": 720
+ },
+ "blocks": [
+  {
+   "box": {
+    "cx": 134.5,
+    "cy": 478.5,
+    "w": 89.0,
+    "h": 27.0,
+    "angle": 0.0
+   },
+   "orientation": "horizontal",
+   "lines": [
+    {
+     "text": "ユウキ",
+     "box": {
+      "cx": 134.5,
+      "cy": 478.5,
+      "w": 89.0,
+      "h": 27.0,
+      "angle": 0.0
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "ユ",
+       "box": {
+        "cx": 104.83,
+        "cy": 478.5,
+        "w": 29.67,
+        "h": 27.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ウ",
+       "box": {
+        "cx": 134.5,
+        "cy": 478.5,
+        "w": 29.67,
+        "h": 27.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "キ",
+       "box": {
+        "cx": 164.17,
+        "cy": 478.5,
+        "w": 29.67,
+        "h": 27.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "ユウキ"
+  },
+  {
+   "box": {
+    "cx": 457.0,
+    "cy": 589.52,
+    "w": 716.0,
+    "h": 153.0,
+    "angle": 0.0
+   },
+   "orientation": "horizontal",
+   "lines": [
+    {
+     "text": "がっこう",
+     "box": {
+      "cx": 273.5,
+      "cy": 521.0,
+      "w": 71.0,
+      "h": 16.0,
+      "angle": 0.0
+     },
+     "orientation": "horizontal",
+     "furigana": true,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "が",
+       "box": {
+        "cx": 246.87,
+        "cy": 521.0,
+        "w": 17.75,
+        "h": 16.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 264.62,
+        "cy": 521.0,
+        "w": 17.75,
+        "h": 16.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "こ",
+       "box": {
+        "cx": 282.37,
+        "cy": 521.0,
+        "w": 17.75,
+        "h": 16.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "う",
+       "box": {
+        "cx": 300.12,
+        "cy": 521.0,
+        "w": 17.75,
+        "h": 16.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      }
+     ]
+    },
+    {
+     "text": "昨日、学校に行っちゃったんだけど、",
+     "box": {
+      "cx": 459.5,
+      "cy": 564.47,
+      "w": 711.0,
+      "h": 45.0,
+      "angle": -0.0
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "昨",
+       "box": {
+        "cx": 122.5,
+        "cy": 564.5,
+        "w": 37.0,
+        "h": 45.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "日",
+       "box": {
+        "cx": 159.5,
+        "cy": 564.5,
+        "w": 37.0,
+        "h": 45.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "、",
+       "box": {
+        "cx": 195.5,
+        "cy": 564.0,
+        "w": 13.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "学",
+       "box": {
+        "cx": 254.0,
+        "cy": 564.0,
+        "w": 42.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "校",
+       "box": {
+        "cx": 296.0,
+        "cy": 564.0,
+        "w": 42.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "に",
+       "box": {
+        "cx": 342.0,
+        "cy": 564.0,
+        "w": 34.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "行",
+       "box": {
+        "cx": 385.75,
+        "cy": 564.0,
+        "w": 37.5,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 423.25,
+        "cy": 564.0,
+        "w": 37.5,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ち",
+       "box": {
+        "cx": 476.5,
+        "cy": 564.0,
+        "w": 39.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ゃ",
+       "box": {
+        "cx": 515.5,
+        "cy": 564.0,
+        "w": 39.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 554.5,
+        "cy": 563.99,
+        "w": 39.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "た",
+       "box": {
+        "cx": 605.5,
+        "cy": 564.0,
+        "w": 33.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ん",
+       "box": {
+        "cx": 649.0,
+        "cy": 564.0,
+        "w": 36.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "だ",
+       "box": {
+        "cx": 694.0,
+        "cy": 564.0,
+        "w": 38.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "け",
+       "box": {
+        "cx": 739.5,
+        "cy": 564.0,
+        "w": 41.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ど",
+       "box": {
+        "cx": 780.5,
+        "cy": 564.0,
+        "w": 41.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "、",
+       "box": {
+        "cx": 808.5,
+        "cy": 564.0,
+        "w": 13.0,
+        "h": 44.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      }
+     ]
+    },
+    {
+     "text": "ざんねん",
+     "box": {
+      "cx": 669.0,
+      "cy": 600.99,
+      "w": 76.0,
+      "h": 18.0,
+      "angle": -0.01
+     },
+     "orientation": "horizontal",
+     "furigana": true,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "ざ",
+       "box": {
+        "cx": 640.5,
+        "cy": 601.0,
+        "w": 19.0,
+        "h": 18.0,
+        "angle": -0.01
+       },
+       "estimated": true
+      },
+      {
+       "text": "ん",
+       "box": {
+        "cx": 659.5,
+        "cy": 601.0,
+        "w": 19.0,
+        "h": 18.0,
+        "angle": -0.01
+       },
+       "estimated": true
+      },
+      {
+       "text": "ね",
+       "box": {
+        "cx": 678.5,
+        "cy": 600.99,
+        "w": 19.0,
+        "h": 18.0,
+        "angle": -0.01
+       },
+       "estimated": true
+      },
+      {
+       "text": "ん",
+       "box": {
+        "cx": 697.5,
+        "cy": 600.99,
+        "w": 19.0,
+        "h": 18.0,
+        "angle": -0.01
+       },
+       "estimated": true
+      }
+     ]
+    },
+    {
+     "text": "誰もいなかった。本当に残念だ！",
+     "box": {
+      "cx": 419.49,
+      "cy": 644.61,
+      "w": 641.0,
+      "h": 43.0,
+      "angle": 0.02
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "誰",
+       "box": {
+        "cx": 120.49,
+        "cy": 644.51,
+        "w": 43.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "も",
+       "box": {
+        "cx": 164.99,
+        "cy": 644.51,
+        "w": 36.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "い",
+       "box": {
+        "cx": 210.99,
+        "cy": 644.51,
+        "w": 38.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "な",
+       "box": {
+        "cx": 254.16,
+        "cy": 644.51,
+        "w": 40.33,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 294.49,
+        "cy": 644.52,
+        "w": 40.33,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 334.83,
+        "cy": 644.54,
+        "w": 40.33,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "た",
+       "box": {
+        "cx": 384.99,
+        "cy": 644.51,
+        "w": 32.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "。",
+       "box": {
+        "cx": 415.49,
+        "cy": 644.5,
+        "w": 13.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "本",
+       "box": {
+        "cx": 472.99,
+        "cy": 644.51,
+        "w": 42.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "当",
+       "box": {
+        "cx": 514.99,
+        "cy": 644.52,
+        "w": 42.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "に",
+       "box": {
+        "cx": 556.99,
+        "cy": 644.54,
+        "w": 42.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "残",
+       "box": {
+        "cx": 604.49,
+        "cy": 644.51,
+        "w": 43.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "念",
+       "box": {
+        "cx": 647.49,
+        "cy": 644.52,
+        "w": 43.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "だ",
+       "box": {
+        "cx": 693.99,
+        "cy": 644.51,
+        "w": 40.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "！",
+       "box": {
+        "cx": 735.49,
+        "cy": 644.5,
+        "w": 9.0,
+        "h": 43.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "昨日、学校に行っちゃったんだけど、誰もいなかった。本当に残念だ！"
+  }
+ ]
+}

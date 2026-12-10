@@ -1,0 +1,132 @@
+[
+ {
+  "x": 869,
+  "y": 535,
+  "note": "volitional 行こう near the end of a long line",
+  "expect": {
+   "char": "行",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": "行く",
+   "matched": "行こう"
+  }
+ },
+ {
+  "x": 901,
+  "y": 535,
+  "note": "こ of 行こう (backtrack)",
+  "expect": {
+   "char": "こ",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": "行く",
+   "matched": "行こう"
+  }
+ },
+ {
+  "x": 791,
+  "y": 535,
+  "note": "second kanji of 倉庫 (backtrack)",
+  "expect": {
+   "char": "庫",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": "倉庫",
+   "matched": "倉庫"
+  }
+ },
+ {
+  "x": 334,
+  "y": 535,
+  "note": "回 inside 後回し (backtrack)",
+  "expect": {
+   "char": "回",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": "後回し",
+   "matched": "後回し"
+  }
+ },
+ {
+  "x": 1058,
+  "y": 535,
+  "note": "な at line end, word wraps onto いか。",
+  "expect": {
+   "char": "な",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": "じゃ無いか",
+   "matched": "じゃないか"
+  }
+ },
+ {
+  "x": 146,
+  "y": 600,
+  "note": "か on the wrapped line still belongs to the first sentence",
+  "expect": {
+   "char": "か",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。"
+  }
+ },
+ {
+  "x": 470,
+  "y": 535,
+  "note": "ellipsis",
+  "expect": {
+   "char": "…",
+   "sentence": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。",
+   "term": null
+  }
+ },
+ {
+  "x": 258,
+  "y": 599,
+  "note": "made-up title in brackets",
+  "expect": {
+   "char": "霜",
+   "sentence": "「霜鍔卿」の噂が本当かどうか、確かめてやる。"
+  }
+ },
+ {
+  "x": 450,
+  "y": 599,
+  "note": "noun after the brackets",
+  "expect": {
+   "char": "噂",
+   "sentence": "「霜鍔卿」の噂が本当かどうか、確かめてやる。",
+   "term": "噂",
+   "matched": "噂"
+  }
+ },
+ {
+  "x": 826,
+  "y": 599,
+  "note": "か inside 確かめて (backtrack)",
+  "expect": {
+   "char": "か",
+   "sentence": "「霜鍔卿」の噂が本当かどうか、確かめてやる。",
+   "term": "確かめる",
+   "matched": "確かめて"
+  }
+ },
+ {
+  "x": 123,
+  "y": 469,
+  "note": "speaker name, middle",
+  "expect": {
+   "char": "ナ",
+   "sentence": "ミナト"
+  }
+ },
+ {
+  "x": 67,
+  "y": 45,
+  "note": "UI text without kana or kanji: no hit",
+  "expect": {
+   "hit": false
+  }
+ },
+ {
+  "x": 930,
+  "y": 250,
+  "note": "scenery: no hit",
+  "expect": {
+   "hit": false
+  }
+ }
+]

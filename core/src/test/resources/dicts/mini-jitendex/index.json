@@ -1,0 +1,9 @@
+{
+  "title": "Mini Jitendex",
+  "revision": "jitendex-test-1",
+  "format": 3,
+  "sequenced": true,
+  "author": "senrigan tests",
+  "frequencyMode": "rank-based",
+  "description": "Hand-made Jitendex-style fixture (structured-content definitions + rank frequencies)"
+}

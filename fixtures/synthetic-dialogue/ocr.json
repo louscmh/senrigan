@@ -1,0 +1,747 @@
+{
+ "version": 2,
+ "source": "lens",
+ "image": {
+  "width": 1280,
+  "height": 720
+ },
+ "blocks": [
+  {
+   "box": {
+    "cx": 67.0,
+    "cy": 45.0,
+    "w": 60.0,
+    "h": 18.0,
+    "angle": 0.0
+   },
+   "orientation": "horizontal",
+   "lines": [
+    {
+     "text": "SKIP",
+     "box": {
+      "cx": 67.0,
+      "cy": 45.0,
+      "w": 60.0,
+      "h": 18.0,
+      "angle": 0.0
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": true,
+     "chars": [
+      {
+       "text": "S",
+       "box": {
+        "cx": 44.5,
+        "cy": 45.0,
+        "w": 15.0,
+        "h": 18.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "K",
+       "box": {
+        "cx": 59.5,
+        "cy": 45.0,
+        "w": 15.0,
+        "h": 18.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "I",
+       "box": {
+        "cx": 74.5,
+        "cy": 45.0,
+        "w": 15.0,
+        "h": 18.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "P",
+       "box": {
+        "cx": 89.5,
+        "cy": 45.0,
+        "w": 15.0,
+        "h": 18.0,
+        "angle": 0.0
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": ""
+  },
+  {
+   "box": {
+    "cx": 122.97,
+    "cy": 469.09,
+    "w": 84.0,
+    "h": 24.0,
+    "angle": 0.12
+   },
+   "orientation": "horizontal",
+   "lines": [
+    {
+     "text": "ミナト",
+     "box": {
+      "cx": 122.97,
+      "cy": 469.09,
+      "w": 84.0,
+      "h": 24.0,
+      "angle": 0.12
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "ミ",
+       "box": {
+        "cx": 94.97,
+        "cy": 469.03,
+        "w": 28.0,
+        "h": 24.0,
+        "angle": 0.12
+       },
+       "estimated": true
+      },
+      {
+       "text": "ナ",
+       "box": {
+        "cx": 122.97,
+        "cy": 469.09,
+        "w": 28.0,
+        "h": 24.0,
+        "angle": 0.12
+       },
+       "estimated": true
+      },
+      {
+       "text": "ト",
+       "box": {
+        "cx": 150.97,
+        "cy": 469.15,
+        "w": 28.0,
+        "h": 24.0,
+        "angle": 0.12
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "ミナト"
+  },
+  {
+   "box": {
+    "cx": 582.0,
+    "cy": 567.97,
+    "w": 982.0,
+    "h": 104.0,
+    "angle": -0.0
+   },
+   "orientation": "horizontal",
+   "lines": [
+    {
+     "text": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃな",
+     "box": {
+      "cx": 582.0,
+      "cy": 535.46,
+      "w": 982.0,
+      "h": 39.0,
+      "angle": -0.0
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "細",
+       "box": {
+        "cx": 109.33,
+        "cy": 535.5,
+        "w": 36.67,
+        "h": 39.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 146.0,
+        "cy": 535.5,
+        "w": 36.67,
+        "h": 39.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "い",
+       "box": {
+        "cx": 182.67,
+        "cy": 535.49,
+        "w": 36.67,
+        "h": 39.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "話",
+       "box": {
+        "cx": 222.0,
+        "cy": 535.0,
+        "w": 36.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "は",
+       "box": {
+        "cx": 262.0,
+        "cy": 535.0,
+        "w": 30.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "後",
+       "box": {
+        "cx": 297.33,
+        "cy": 535.0,
+        "w": 36.67,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "回",
+       "box": {
+        "cx": 334.0,
+        "cy": 535.0,
+        "w": 36.67,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "し",
+       "box": {
+        "cx": 370.67,
+        "cy": 534.99,
+        "w": 36.67,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "だ",
+       "box": {
+        "cx": 413.0,
+        "cy": 535.0,
+        "w": 32.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "…",
+       "box": {
+        "cx": 452.25,
+        "cy": 535.0,
+        "w": 34.5,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "…",
+       "box": {
+        "cx": 486.75,
+        "cy": 535.0,
+        "w": 34.5,
+        "h": 38.01,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "と",
+       "box": {
+        "cx": 531.63,
+        "cy": 535.0,
+        "w": 33.25,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "に",
+       "box": {
+        "cx": 564.88,
+        "cy": 535.0,
+        "w": 33.25,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 598.13,
+        "cy": 534.99,
+        "w": 33.25,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "く",
+       "box": {
+        "cx": 631.38,
+        "cy": 534.99,
+        "w": 33.25,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "港",
+       "box": {
+        "cx": 678.0,
+        "cy": 535.0,
+        "w": 36.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "の",
+       "box": {
+        "cx": 715.5,
+        "cy": 535.0,
+        "w": 31.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "倉",
+       "box": {
+        "cx": 754.25,
+        "cy": 535.0,
+        "w": 36.5,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "庫",
+       "box": {
+        "cx": 790.75,
+        "cy": 535.0,
+        "w": 36.5,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "へ",
+       "box": {
+        "cx": 830.0,
+        "cy": 535.0,
+        "w": 34.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "行",
+       "box": {
+        "cx": 869.0,
+        "cy": 535.0,
+        "w": 32.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "こ",
+       "box": {
+        "cx": 901.0,
+        "cy": 535.0,
+        "w": 32.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "う",
+       "box": {
+        "cx": 942.0,
+        "cy": 535.0,
+        "w": 22.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "じ",
+       "box": {
+        "cx": 987.0,
+        "cy": 535.0,
+        "w": 30.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ゃ",
+       "box": {
+        "cx": 1017.0,
+        "cy": 535.0,
+        "w": 30.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "な",
+       "box": {
+        "cx": 1057.5,
+        "cy": 535.0,
+        "w": 31.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      }
+     ]
+    },
+    {
+     "text": "いか。「霜鍔卿」の噂が本当かどうか、確かめてやる。",
+     "box": {
+      "cx": 552.0,
+      "cy": 599.48,
+      "w": 920.0,
+      "h": 41.0,
+      "angle": -0.0
+     },
+     "orientation": "horizontal",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "い",
+       "box": {
+        "cx": 110.0,
+        "cy": 599.5,
+        "w": 36.0,
+        "h": 41.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 146.0,
+        "cy": 599.5,
+        "w": 36.0,
+        "h": 41.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "。",
+       "box": {
+        "cx": 171.0,
+        "cy": 599.0,
+        "w": 12.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "「",
+       "box": {
+        "cx": 232.5,
+        "cy": 599.0,
+        "w": 11.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "霜",
+       "box": {
+        "cx": 257.67,
+        "cy": 599.0,
+        "w": 37.33,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "鍔",
+       "box": {
+        "cx": 295.0,
+        "cy": 599.0,
+        "w": 37.33,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "卿",
+       "box": {
+        "cx": 332.33,
+        "cy": 599.0,
+        "w": 37.33,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "」",
+       "box": {
+        "cx": 361.0,
+        "cy": 599.0,
+        "w": 12.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "の",
+       "box": {
+        "cx": 410.0,
+        "cy": 599.0,
+        "w": 32.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "噂",
+       "box": {
+        "cx": 450.5,
+        "cy": 599.0,
+        "w": 33.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "が",
+       "box": {
+        "cx": 487.0,
+        "cy": 599.0,
+        "w": 36.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "本",
+       "box": {
+        "cx": 524.5,
+        "cy": 599.0,
+        "w": 35.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "当",
+       "box": {
+        "cx": 559.5,
+        "cy": 599.0,
+        "w": 35.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 603.0,
+        "cy": 599.0,
+        "w": 32.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ど",
+       "box": {
+        "cx": 643.0,
+        "cy": 599.0,
+        "w": 30.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "う",
+       "box": {
+        "cx": 673.0,
+        "cy": 599.0,
+        "w": 30.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 717.5,
+        "cy": 599.0,
+        "w": 33.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "、",
+       "box": {
+        "cx": 740.0,
+        "cy": 599.0,
+        "w": 12.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "確",
+       "box": {
+        "cx": 789.33,
+        "cy": 599.0,
+        "w": 36.67,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 826.0,
+        "cy": 599.0,
+        "w": 36.67,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "め",
+       "box": {
+        "cx": 862.67,
+        "cy": 599.0,
+        "w": 36.67,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "て",
+       "box": {
+        "cx": 903.5,
+        "cy": 599.0,
+        "w": 31.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "や",
+       "box": {
+        "cx": 942.25,
+        "cy": 599.0,
+        "w": 34.5,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "る",
+       "box": {
+        "cx": 976.75,
+        "cy": 599.0,
+        "w": 34.5,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "。",
+       "box": {
+        "cx": 1006.0,
+        "cy": 599.0,
+        "w": 12.0,
+        "h": 40.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "細かい話は後回しだ……とにかく港の倉庫へ行こうじゃないか。「霜鍔卿」の噂が本当かどうか、確かめてやる。"
+  }
+ ]
+}

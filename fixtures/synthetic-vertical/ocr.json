@@ -1,0 +1,308 @@
+{
+ "version": 2,
+ "source": "lens",
+ "image": {
+  "width": 720,
+  "height": 1280
+ },
+ "blocks": [
+  {
+   "box": {
+    "cx": 544.0,
+    "cy": 538.5,
+    "w": 50.0,
+    "h": 765.0,
+    "angle": -0.0
+   },
+   "orientation": "vertical",
+   "lines": [
+    {
+     "text": "食べさせられなかったのは、",
+     "box": {
+      "cx": 544.0,
+      "cy": 538.5,
+      "w": 50.0,
+      "h": 765.0,
+      "angle": -0.0
+     },
+     "orientation": "vertical",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "食",
+       "box": {
+        "cx": 544.0,
+        "cy": 181.75,
+        "w": 50.0,
+        "h": 51.5,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "べ",
+       "box": {
+        "cx": 544.0,
+        "cy": 233.25,
+        "w": 50.0,
+        "h": 51.5,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "さ",
+       "box": {
+        "cx": 544.0,
+        "cy": 313.25,
+        "w": 50.0,
+        "h": 50.5,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "せ",
+       "box": {
+        "cx": 544.0,
+        "cy": 363.75,
+        "w": 50.0,
+        "h": 50.5,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "ら",
+       "box": {
+        "cx": 544.0,
+        "cy": 435.0,
+        "w": 50.0,
+        "h": 52.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "れ",
+       "box": {
+        "cx": 544.0,
+        "cy": 487.0,
+        "w": 50.0,
+        "h": 52.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "な",
+       "box": {
+        "cx": 544.0,
+        "cy": 557.0,
+        "w": 50.0,
+        "h": 56.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "か",
+       "box": {
+        "cx": 544.0,
+        "cy": 613.0,
+        "w": 50.0,
+        "h": 56.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 544.0,
+        "cy": 669.0,
+        "w": 50.0,
+        "h": 56.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "た",
+       "box": {
+        "cx": 544.0,
+        "cy": 739.5,
+        "w": 50.0,
+        "h": 43.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "の",
+       "box": {
+        "cx": 544.0,
+        "cy": 804.0,
+        "w": 50.0,
+        "h": 38.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "は",
+       "box": {
+        "cx": 544.0,
+        "cy": 863.5,
+        "w": 50.0,
+        "h": 41.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      },
+      {
+       "text": "、",
+       "box": {
+        "cx": 544.0,
+        "cy": 913.5,
+        "w": 50.0,
+        "h": 15.0,
+        "angle": -0.0
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "食べさせられなかったのは、"
+  },
+  {
+   "box": {
+    "cx": 432.89,
+    "cy": 414.01,
+    "w": 48.0,
+    "h": 520.0,
+    "angle": 0.02
+   },
+   "orientation": "vertical",
+   "lines": [
+    {
+     "text": "本当に残念だった。",
+     "box": {
+      "cx": 432.89,
+      "cy": 414.01,
+      "w": 48.0,
+      "h": 520.0,
+      "angle": 0.02
+     },
+     "orientation": "vertical",
+     "furigana": false,
+     "ignored": false,
+     "chars": [
+      {
+       "text": "本",
+       "box": {
+        "cx": 432.99,
+        "cy": 182.68,
+        "w": 48.0,
+        "h": 57.33,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "当",
+       "box": {
+        "cx": 432.96,
+        "cy": 240.01,
+        "w": 48.0,
+        "h": 57.33,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "に",
+       "box": {
+        "cx": 432.94,
+        "cy": 297.34,
+        "w": 48.0,
+        "h": 57.33,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "残",
+       "box": {
+        "cx": 432.99,
+        "cy": 369.26,
+        "w": 48.0,
+        "h": 54.5,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "念",
+       "box": {
+        "cx": 432.97,
+        "cy": 423.76,
+        "w": 48.0,
+        "h": 54.5,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "だ",
+       "box": {
+        "cx": 432.99,
+        "cy": 494.51,
+        "w": 48.0,
+        "h": 51.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "っ",
+       "box": {
+        "cx": 432.97,
+        "cy": 545.51,
+        "w": 48.0,
+        "h": 51.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "た",
+       "box": {
+        "cx": 432.99,
+        "cy": 614.01,
+        "w": 48.0,
+        "h": 42.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      },
+      {
+       "text": "。",
+       "box": {
+        "cx": 433.0,
+        "cy": 664.51,
+        "w": 48.0,
+        "h": 19.0,
+        "angle": 0.02
+       },
+       "estimated": true
+      }
+     ]
+    }
+   ],
+   "text": "本当に残念だった。"
+  }
+ ]
+}

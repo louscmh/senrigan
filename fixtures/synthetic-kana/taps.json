@@ -1,0 +1,105 @@
+[
+ {
+  "x": 696,
+  "y": 510,
+  "note": "シ of シマだ: シマ, not 島田 (しまだ only through kana conversion across the script boundary)",
+  "expect": {
+   "char": "シ",
+   "sentence": "駅前の通りは昔から俺たちのシマだ。",
+   "term": "シマ",
+   "matched": "シマ"
+  }
+ },
+ {
+  "x": 735,
+  "y": 510,
+  "note": "マ of シマだ",
+  "expect": {
+   "char": "マ",
+   "term": "シマ",
+   "matched": "シマ"
+  }
+ },
+ {
+  "x": 782,
+  "y": 510,
+  "note": "だ of シマだ: the copula, not 島田",
+  "expect": {
+   "char": "だ",
+   "term": "だ",
+   "matched": "だ"
+  }
+ },
+ {
+  "x": 562,
+  "y": 580,
+  "note": "ダ of さっきダチ: ダチ, not 殺気立つ (さっきだち)",
+  "expect": {
+   "char": "ダ",
+   "sentence": "あいつとはついさっきダチになったんだ。",
+   "term": "ダチ",
+   "matched": "ダチ"
+  }
+ },
+ {
+  "x": 603,
+  "y": 580,
+  "note": "チ of さっきダチ",
+  "expect": {
+   "char": "チ",
+   "term": "ダチ",
+   "matched": "ダチ"
+  }
+ },
+ {
+  "x": 435,
+  "y": 580,
+  "note": "さ of ついさっき: the longer entry as written wins over さっき",
+  "expect": {
+   "char": "さ",
+   "term": "ついさっき",
+   "matched": "ついさっき"
+  }
+ },
+ {
+  "x": 344,
+  "y": 580,
+  "note": "つ of ついさっき",
+  "expect": {
+   "char": "つ",
+   "term": "ついさっき",
+   "matched": "ついさっき"
+  }
+ },
+ {
+  "x": 387,
+  "y": 649,
+  "note": "サ of サボる: a mixed-script word that matches as written",
+  "expect": {
+   "char": "サ",
+   "sentence": "明日の授業をサボるつもりか？",
+   "term": "サボる",
+   "matched": "サボる"
+  }
+ },
+ {
+  "x": 468,
+  "y": 649,
+  "note": "る of サボる: the look-back may start in the katakana",
+  "expect": {
+   "char": "る",
+   "term": "サボる",
+   "matched": "サボる"
+  }
+ },
+ {
+  "x": 518,
+  "y": 510,
+  "note": "俺 of 俺たち",
+  "expect": {
+   "char": "俺",
+   "term": "俺たち",
+   "matched": "俺たち"
+  }
+ }
+]

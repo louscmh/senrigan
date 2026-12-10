@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- canTakeScreenshot enables takeScreenshot() (API 30+). The only events are window state
+     changes (an app or dialog coming to the front), used to remember the foreground app's
+     package name for captures: one callback per app switch, which stores a string and does
+     nothing else. No window content is read (canRetrieveWindowContent is off). Otherwise the
+     service does no work until the bubble is tapped. canRequestFilterKeyEvents allows the
+     volume-key shortcut (phase 5): key events are only requested while the user turns it on
+     (FLAG_REQUEST_FILTER_KEY_EVENTS at run time), so by default no keys reach the service. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:canRequestFilterKeyEvents="true"
+    android:canRetrieveWindowContent="false"
+    android:canTakeScreenshot="true"
+    android:description="@string/service_description"
+    android:notificationTimeout="0" />

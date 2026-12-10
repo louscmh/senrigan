@@ -1,0 +1,47 @@
+[
+ {
+  "x": 544,
+  "y": 182,
+  "note": "食 of 食べさせられなかった",
+  "expect": {
+   "char": "食",
+   "sentence": "食べさせられなかったのは、本当に残念だった。",
+   "term": "食べる",
+   "matched": "食べさせられなかった"
+  }
+ },
+ {
+  "x": 433,
+  "y": 369,
+  "note": "残 in the second column: sentence spans both columns",
+  "expect": {
+   "char": "残",
+   "sentence": "食べさせられなかったのは、本当に残念だった。",
+   "term": "残念"
+  }
+ },
+ {
+  "x": 590,
+  "y": 313,
+  "note": "right of column 1, within one column-width",
+  "expect": {
+   "char": "さ"
+  }
+ },
+ {
+  "x": 650,
+  "y": 600,
+  "note": "right of column 1, beyond one column-width",
+  "expect": {
+   "hit": false
+  }
+ },
+ {
+  "x": 544,
+  "y": 1000,
+  "note": "below the end of column 1",
+  "expect": {
+   "hit": false
+  }
+ }
+]
